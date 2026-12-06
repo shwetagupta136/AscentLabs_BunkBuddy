@@ -1,0 +1,356 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --bg: #090b14;
+    --card: #141626;
+    --purple: #8b5cf6;
+    --light-purple: #a78bfa;
+    --text: #ffffff;
+    --muted: #999bb3;
+    --border: #292b42;
+    --green: #34d399;
+    --red: #fb7185;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+/* Navigation */
+
+header {
+    border-bottom: 1px solid var(--border);
+    background: rgba(9, 11, 20, 0.9);
+}
+
+.navbar {
+    max-width: 1150px;
+    margin: auto;
+    padding: 22px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h2,
+footer h3 {
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.navbar h2 span,
+footer h3 span {
+    color: var(--purple);
+}
+
+.navbar p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* Main Container */
+
+.container {
+    max-width: 1050px;
+    margin: auto;
+    padding: 65px 25px;
+}
+
+/* Hero */
+
+.hero {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.tagline {
+    color: var(--light-purple);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    line-height: 1.15;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+.hero h1 span {
+    color: var(--light-purple);
+}
+
+.description {
+    color: var(--muted);
+    max-width: 550px;
+    margin: 20px auto 0;
+    font-size: 15px;
+}
+
+/* Calculator */
+
+.calculator {
+    max-width: 650px;
+    margin: auto;
+    padding: 35px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.25);
+}
+
+.calculator h2,
+.subjects h2 {
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+.calculator > p,
+.subjects > p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* Input Fields */
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: #0d0f1b;
+    color: white;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-group input:focus {
+    border-color: var(--purple);
+    box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.15);
+}
+
+/* Buttons */
+
+button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #8b5cf6, #7041db);
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(139, 92, 246, 0.3);
+}
+
+/* Results */
+
+.results {
+    display: none;
+    margin-top: 30px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.result-card {
+    padding: 22px;
+    border: 1px solid var(--border);
+    background: #0e1020;
+    border-radius: 13px;
+}
+
+.result-card p {
+    color: var(--muted);
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+.result-card h2 {
+    color: var(--light-purple);
+    font-size: 30px;
+}
+
+.error {
+    color: var(--red);
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+#statusMessage {
+    grid-column: 1 / -1;
+    padding: 15px;
+    border-radius: 10px;
+    background: rgba(139, 92, 246, 0.1);
+    color: var(--light-purple);
+    font-size: 14px;
+    text-align: center;
+}
+
+/* Subjects */
+
+.subjects {
+    margin-top: 85px;
+    text-align: center;
+}
+
+.secondary-btn {
+    max-width: 200px;
+    margin-top: 20px;
+    background: transparent;
+    border: 1px solid var(--purple);
+    color: var(--light-purple);
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 35px 20px;
+    background: #0d0f1b;
+    border-top: 1px solid var(--border);
+}
+
+footer p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+    .navbar {
+        padding: 18px;
+    }
+
+    .navbar p {
+        font-size: 10px;
+    }
+
+    .container {
+        padding: 45px 18px;
+    }
+
+    .hero {
+        margin-bottom: 35px;
+    }
+
+    .hero h1 {
+        letter-spacing: -1px;
+    }
+
+    .calculator {
+        padding: 23px 18px;
+    }
+
+    .results {
+        grid-template-columns: 1fr;
+    }
+
+    .subjects {
+        margin-top: 60px;
+    }
+}
+
+/* MULTIPLE SUBJECTS DESIGN */
+
+.subject-card {
+    background: #151525;
+    border: 1px solid #292943;
+    border-radius: 16px;
+    padding: 25px;
+    margin: 25px auto;
+    max-width: 650px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.subject-card h3 {
+    color: #a78bfa;
+    margin-bottom: 5px;
+    font-size: 22px;
+}
+
+.subject-card input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #292943;
+    border-radius: 9px;
+    background: #0d0d1b;
+    color: white;
+    font-size: 15px;
+    outline: none;
+}
+
+.subject-card input:focus {
+    border-color: #8b5cf6;
+}
+
+.subject-card button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 9px;
+    background: linear-gradient(90deg, #8b5cf6, #713be0);
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.subject-card button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 18px rgba(139, 92, 246, 0.3);
+}
+
+.subjectResult {
+    color: #c4b5fd;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+    .subject-card {
+        padding: 18px;
+        margin: 20px 10px;
+    }
+}
