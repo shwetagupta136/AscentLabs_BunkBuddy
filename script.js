@@ -61,9 +61,11 @@ function calculateAttendance() {
 document.getElementById("percentage").textContent =
     percentage.toFixed(2) + "%";
 
-document.getElementById("bunks").textContent = bunk;
 
-document.getElementById("recovery").textContent = required;
+document.getElementById("bunkCount").textContent = bunk;
+
+document.getElementById("requiredCount").textContent = required;
+
 
 document.getElementById("statusMessage").textContent = message;
 
